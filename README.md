@@ -1,6 +1,6 @@
 # Anika Nath
 
-I am a planetary scientist with an M.S. in Planetary Science and bachelor's degrees in Earth, Atmospheric and Planetary Sciences and Physics from MIT.
+I am a planetary scientist with a master's degree in Earth and Planetary Sciences and a bachelor's double major in Earth, Atmospheric and Planetary Sciences and Physics from MIT.
 
 My research experience spans planetary science, astronomy, numerical modeling, and data analysis. I am interested in understanding how landscapes form and evolve across Earth and other planets. I am also interested in developing scientific visualizations that support scientific investigations and improve public understanding of science.
 
