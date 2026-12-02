@@ -46,14 +46,11 @@ Analyzed particle trajectories and transit-time distributions across numerical s
 
 ## Technical Skills Demonstrated
 
-- **Numerical modeling:** Finite-difference methods, numerical integration, and modeling physical systems.
-- **Model validation:** Comparison with analytical solutions, numerical stability tests, and sensitivity analysis.
+- **Numerical modeling and validation:** Finite-difference methods, numerical integration, analytical verification, and numerical stability tests.
 - **Simulation analysis:** Analysis of multidimensional simulation data, particle trajectories, and physical parameter dependence.
-- **Astronomical data analysis:** Image processing, photometry, spectral extraction, and reflectance spectroscopy.
-- **Coordinate transformations:** Projection of simulation results into observational geometries.
-- **Statistical analysis:** Distribution analysis, uncertainty estimation, and statistical significance testing.
-- **Scientific visualization:** Visualization of physical processes, spatial structures, and scientific datasets.
-- **Interactive visualization:** Development of interactive 3D simulations for physics education.
+- **Astronomical data analysis:** Image processing, photometry, spectral extraction, reflectance spectroscopy, and coordinate transformations.
+- **Statistical analysis:** Distribution analysis, uncertainty estimation, sensitivity analysis, and statistical significance testing.
+- **Scientific visualization:** Visualization of scientific datasets and physical processes, interactive 3D simulations.
 
 ## Tools and Libraries
 
